@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">
+                <h2>Expense <span>Tracker</span></h2>
+            </div>
+            <ul class="nav-links">
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+            <div class="actions">
+                <button class="logout-btn">Log out</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Section -->
+    <main class="show-box">
+        <!-- Left Panel (Expenses + Balance) -->
+        <section class="left">
+            <div class="display-box">
+                <h2>Balance</h2>
+                <div class="display" id="balanceDisplay"></div>
+            </div>
+
+            <div class="expenses-section">
+                <div class="expenses-header">
+                    <h3>Expense List</h3>
+                    <span class="count" id="count"></span>
+                </div>
+
+                <!-- Expenses Container -->
+                <div class="expenses" id="expenseBox">
+                    <!-- Example Expense -->
+                    <!-- <div class="expense">
+                        <div class="expense-info">
+                            <p class="expense-name">KFC</p>
+                            <span class="expense-category">Food</span>
+                            <span class="expense-date">12 Nov 2025</span>
+                        </div>
+
+                        <div class="expense-right">
+                            <div class="expense-amount">2000 /-</div>
+                            <div class="expense-actions">
+                                <button class="edit">✏️</button>
+                                <button class="delete">🗑️</button>
+                            </div>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Panel (Add Section) -->
+        <section class="right">
+            <div class="add-balance">
+                <input type="number" placeholder="Add balance" id="balanceInput">
+                <button id="addBalance">Add +</button>
+            </div>
+
+            <div class="add-expense">
+                <h2>Add Expense</h2>
+                <input type="text" placeholder="Name" id="expenseName">
+                <input type="number" placeholder="Price" id="expensePrice">
+                <input type="date" id="date">
+                <select id="select">
+                    <option disabled selected>Category</option>
+                    <option value="Food">Food</option>
+                    <option value="Medicine">Medical</option>
+                    <option value="Travel">Travel</option>
+                    <option value="Studies">Studies</option>
+                </select>
+                <button id="addExpense">Add Expense</button>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
